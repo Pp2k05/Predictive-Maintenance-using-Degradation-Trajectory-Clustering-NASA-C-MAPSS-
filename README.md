@@ -67,6 +67,6 @@ Hybrid supervised unsupervised models
 
 Real time health monitoring systems
 
-📚 References
+# References
 
 NASA Prognostics Center of Excellence – C-MAPSS Dataset
