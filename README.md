@@ -1,5 +1,15 @@
 # Predictive-Maintenance-using-Degradation-Trajectory-Clustering-NASA-C-MAPSS-
-Predictive maintenance of aircraft engines using the NASA C-MAPSS FD001 dataset. Multivariate sensor time-series data is analyzed to identify distinct engine degradation patterns. The project uses unsupervised learning to discover health states and degradation trajectories, supporting data-driven maintenance decision making.
+
+•Transformed raw multivariate time-series sensor data (~20+ sensors, 100+ engine units) into degradation
+trajectories using statistical summaries, rolling trends, and slope-based features, reducing dimensionality
+and noise across operational cycles.
+• Applied PCA to compress engineered features by ~70–80% while preserving dominant variance,
+followed by unsupervised clustering to identify latent engine health states without labeled failure
+data.
+• Identified multiple degradation patterns spanning early-stage, mid-life, and near-failure engine
+behavior, enabling comparative analysis of fault progression across engine populations.
+• Enabled data-driven maintenance insights by linking cluster transitions to remaining operational
+trends, supporting proactive maintenance planning and reducing reliance on rule-based thresholds.
 
 
 # Objectives
